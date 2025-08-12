@@ -12,8 +12,8 @@ dist
 dist-ssr
 *.local
 
+
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -23,8 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
-.env
 /firebase-admin-sdk.json
 .firebase-admin-sdk.json
 
 .qodo
+config.bat
